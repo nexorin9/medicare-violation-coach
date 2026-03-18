@@ -1,0 +1,56 @@
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Virtual environments
+venv/
+.venv/
+
+# Node modules
+node_modules/
+
+# Build outputs
+dist/
+build/
+coverage/
+.next/
+.nuxt/
+
+# Data and logs
+data/*.log
+data/*.tmp
+data/*.temp
+data/*.cache
+logs/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Test coverage
+coverage/
+
+# Runtime generated data files (not included: sample/ directory)
+data/runtime-*.csv
+data/export-*.csv
+data/*.csv.tmp
+
+# Score file (round metadata)
+score.json
+
+# Temporary files
+temp/
+tmp/
+*.temp
+*.tmp

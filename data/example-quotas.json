@@ -1,0 +1,397 @@
+{
+  "metadata": {
+    "hospitalName": "示例医院",
+    "year": 2025,
+    "month": 1,
+    "version": "1.0.0",
+    "description": "科室定额标准配置"
+  },
+  "departmentQuotas": [
+    {
+      "id": "dept_001",
+      "code": "内科系统",
+      "name": "内科系统",
+      "period": "month",
+      "limitValue": 500000,
+      "unit": "元",
+      "description": "内科系统月度费用定额",
+      "active": true
+    },
+    {
+      "id": "dept_001_q",
+      "code": "内科系统",
+      "name": "内科系统",
+      "period": "quarter",
+      "limitValue": 1500000,
+      "unit": "元",
+      "description": "内科系统季度费用定额",
+      "active": true
+    },
+    {
+      "id": "dept_001_y",
+      "code": "内科系统",
+      "name": "内科系统",
+      "period": "year",
+      "limitValue": 6000000,
+      "unit": "元",
+      "description": "内科系统年度费用定额",
+      "active": true
+    },
+    {
+      "id": "dept_002",
+      "code": "外科系统",
+      "name": "外科系统",
+      "period": "month",
+      "limitValue": 600000,
+      "unit": "元",
+      "description": "外科系统月度费用定额",
+      "active": true
+    },
+    {
+      "id": "dept_002_q",
+      "code": "外科系统",
+      "name": "外科系统",
+      "period": "quarter",
+      "limitValue": 1800000,
+      "unit": "元",
+      "description": "外科系统季度费用定额",
+      "active": true
+    },
+    {
+      "id": "dept_002_y",
+      "code": "外科系统",
+      "name": "外科系统",
+      "period": "year",
+      "limitValue": 7200000,
+      "unit": "元",
+      "description": "外科系统年度费用定额",
+      "active": true
+    },
+    {
+      "id": "dept_003",
+      "code": "急诊科",
+      "name": "急诊科",
+      "period": "month",
+      "limitValue": 300000,
+      "unit": "元",
+      "description": "急诊科月度费用定额",
+      "active": true
+    },
+    {
+      "id": "dept_003_q",
+      "code": "急诊科",
+      "name": "急诊科",
+      "period": "quarter",
+      "limitValue": 900000,
+      "unit": "元",
+      "description": "急诊科季度费用定额",
+      "active": true
+    },
+    {
+      "id": "dept_003_y",
+      "code": "急诊科",
+      "name": "急诊科",
+      "period": "year",
+      "limitValue": 3600000,
+      "unit": "元",
+      "description": "急诊科年度费用定额",
+      "active": true
+    },
+    {
+      "id": "dept_004",
+      "code": "ICU",
+      "name": "重症医学科",
+      "period": "month",
+      "limitValue": 800000,
+      "unit": "元",
+      "description": "ICU月度费用定额",
+      "active": true
+    },
+    {
+      "id": "dept_004_q",
+      "code": "ICU",
+      "name": "重症医学科",
+      "period": "quarter",
+      "limitValue": 2400000,
+      "unit": "元",
+      "description": "ICU季度费用定额",
+      "active": true
+    },
+    {
+      "id": "dept_004_y",
+      "code": "ICU",
+      "name": "重症医学科",
+      "period": "year",
+      "limitValue": 9600000,
+      "unit": "元",
+      "description": "ICU年度费用定额",
+      "active": true
+    },
+    {
+      "id": "dept_005",
+      "code": "检查科室",
+      "name": "检查科室",
+      "period": "month",
+      "limitValue": 200000,
+      "unit": "元",
+      "description": "检查科室月度费用定额",
+      "active": true
+    },
+    {
+      "id": "dept_005_q",
+      "code": "检查科室",
+      "name": "检查科室",
+      "period": "quarter",
+      "limitValue": 600000,
+      "unit": "元",
+      "description": "检查科室季度费用定额",
+      "active": true
+    },
+    {
+      "id": "dept_005_y",
+      "code": "检查科室",
+      "name": "检查科室",
+      "period": "year",
+      "limitValue": 2400000,
+      "unit": "元",
+      "description": "检查科室年度费用定额",
+      "active": true
+    },
+    {
+      "id": "dept_006",
+      "code": "药剂科",
+      "name": "药剂科",
+      "period": "month",
+      "limitValue": 150000,
+      "unit": "元",
+      "description": "药剂科月度费用定额",
+      "active": true
+    },
+    {
+      "id": "dept_006_q",
+      "code": "药剂科",
+      "name": "药剂科",
+      "period": "quarter",
+      "limitValue": 450000,
+      "unit": "元",
+      "description": "药剂科季度费用定额",
+      "active": true
+    },
+    {
+      "id": "dept_006_y",
+      "code": "药剂科",
+      "name": "药剂科",
+      "period": "year",
+      "limitValue": 1800000,
+      "unit": "元",
+      "description": "药剂科年度费用定额",
+      "active": true
+    }
+  ],
+  "drgQuotas": [
+    {
+      "id": "drg_001",
+      "code": "肺炎",
+      "name": "肺炎",
+      "period": "month",
+      "limitValue": 5000,
+      "unit": "元/例",
+      "description": "肺炎（简单病例）病种定额",
+      "active": true
+    },
+    {
+      "id": "drg_001_c",
+      "code": "肺炎",
+      "name": "肺炎(复杂)",
+      "period": "month",
+      "limitValue": 10000,
+      "unit": "元/例",
+      "description": "肺炎（复杂病例）病种定额",
+      "active": true
+    },
+    {
+      "id": "drg_002",
+      "code": "阑尾炎",
+      "name": "阑尾炎",
+      "period": "month",
+      "limitValue": 8000,
+      "unit": "元/例",
+      "description": "阑尾炎（简单病例）病种定额",
+      "active": true
+    },
+    {
+      "id": "drg_002_c",
+      "code": "阑尾炎",
+      "name": "阑尾炎(复杂)",
+      "period": "month",
+      "limitValue": 15000,
+      "unit": "元/例",
+      "description": "阑尾炎（复杂病例）病种定额",
+      "active": true
+    },
+    {
+      "id": "drg_003",
+      "code": "骨折",
+      "name": "骨折",
+      "period": "month",
+      "limitValue": 12000,
+      "unit": "元/例",
+      "description": "骨折（简单病例）病种定额",
+      "active": true
+    },
+    {
+      "id": "drg_003_c",
+      "code": "骨折",
+      "name": "骨折(复杂)",
+      "period": "month",
+      "limitValue": 20000,
+      "unit": "元/例",
+      "description": "骨折（复杂病例）病种定额",
+      "active": true
+    },
+    {
+      "id": "drg_004",
+      "code": "冠心病",
+      "name": "冠心病",
+      "period": "month",
+      "limitValue": 15000,
+      "unit": "元/例",
+      "description": "冠心病（简单病例）病种定额",
+      "active": true
+    },
+    {
+      "id": "drg_004_c",
+      "code": "冠心病",
+      "name": "冠心病(复杂)",
+      "period": "month",
+      "limitValue": 25000,
+      "unit": "元/例",
+      "description": "冠心病（复杂病例）病种定额",
+      "active": true
+    },
+    {
+      "id": "drg_005",
+      "code": "脑卒中",
+      "name": "脑卒中",
+      "period": "month",
+      "limitValue": 20000,
+      "unit": "元/例",
+      "description": "脑卒中（简单病例）病种定额",
+      "active": true
+    },
+    {
+      "id": "drg_005_c",
+      "code": "脑卒中",
+      "name": "脑卒中(复杂)",
+      "period": "month",
+      "limitValue": 35000,
+      "unit": "元/例",
+      "description": "脑卒中（复杂病例）病种定额",
+      "active": true
+    },
+    {
+      "id": "drg_006",
+      "code": "肿瘤化疗",
+      "name": "肿瘤化疗",
+      "period": "month",
+      "limitValue": 18000,
+      "unit": "元/例",
+      "description": "肿瘤化疗病种定额",
+      "active": true
+    }
+  ],
+  "itemQuotas": [
+    {
+      "id": "item_001",
+      "code": "CT检查",
+      "name": "CT检查",
+      "period": "month",
+      "limitValue": 100000,
+      "unit": "元",
+      "description": "CT检查月度费用定额",
+      "active": true
+    },
+    {
+      "id": "item_002",
+      "code": "MRI检查",
+      "name": "MRI检查",
+      "period": "month",
+      "limitValue": 80000,
+      "unit": "元",
+      "description": "MRI检查月度费用定额",
+      "active": true
+    },
+    {
+      "id": "item_003",
+      "code": "DSA造影",
+      "name": "DSA造影",
+      "period": "month",
+      "limitValue": 60000,
+      "unit": "元",
+      "description": "DSA造影月度费用定额",
+      "active": true
+    },
+    {
+      "id": "item_004",
+      "code": "高值耗材",
+      "name": "高值耗材",
+      "period": "month",
+      "limitValue": 200000,
+      "unit": "元",
+      "description": "高值耗材月度费用定额",
+      "active": true
+    },
+    {
+      "id": "item_005",
+      "code": "特殊药品",
+      "name": "特殊药品",
+      "period": "month",
+      "limitValue": 100000,
+      "unit": "元",
+      "description": "特殊药品月度费用定额",
+      "active": true
+    }
+  ],
+  "ratioControls": [
+    {
+      "id": "ratio_001",
+      "name": "药占比",
+      "code": "drug_ratio",
+      "upperLimit": 30,
+      "warningLimit": 25,
+      "description": "药品费用占总费用的比例上限"
+    },
+    {
+      "id": "ratio_002",
+      "name": "耗材占比",
+      "code": "material_ratio",
+      "upperLimit": 20,
+      "warningLimit": 15,
+      "description": "耗材费用占总费用的比例上限"
+    },
+    {
+      "id": "ratio_003",
+      "name": "检查占比",
+      "code": "check_ratio",
+      "upperLimit": 25,
+      "warningLimit": 20,
+      "description": "检查费用占总费用的比例上限"
+    },
+    {
+      "id": "ratio_004",
+      "name": "手术占比",
+      "code": "surgery_ratio",
+      "upperLimit": 15,
+      "warningLimit": 12,
+      "description": "手术费用占总费用的比例上限"
+    },
+    {
+      "id": "ratio_005",
+      "name": "自费项目比例",
+      "code": "self_pay_ratio",
+      "upperLimit": 10,
+      "warningLimit": 8,
+      "description": "自费项目费用占总费用的比例上限"
+    }
+  ]
+}

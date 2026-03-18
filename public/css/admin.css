@@ -1,0 +1,411 @@
+/* 管理员设置页面样式 */
+
+/* 页面标题 */
+.admin-header {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.admin-header h1 {
+  font-size: 1.8em;
+  margin-bottom: 10px;
+}
+
+.admin-header p {
+  opacity: 0.9;
+}
+
+/* 标签页 */
+.settings-tabs {
+  display: flex;
+  gap: 10px;
+  margin: 20px 0;
+  padding: 0 20px;
+}
+
+.settings-tab {
+  padding: 12px 25px;
+  border: 2px solid #667eea;
+  border-radius: 25px;
+  cursor: pointer;
+  background: white;
+  color: #667eea;
+  font-weight: 500;
+  transition: all 0.3s;
+}
+
+.settings-tab:hover {
+  background: #f8f9fa;
+}
+
+.settings-tab.active {
+  background: #667eea;
+  color: white;
+}
+
+/* 表单区域 */
+.config-form {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.form-group {
+  margin-bottom: 25px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 8px;
+  color: #666;
+  font-weight: 500;
+  font-size: 0.95em;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 12px 15px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 1em;
+  transition: border-color 0.3s;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: #667eea;
+}
+
+.form-group textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+/* 配置项卡片 */
+.config-card {
+  background: #f8f9fa;
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 20px;
+  border: 1px solid #e9ecef;
+}
+
+.config-card h4 {
+  margin-top: 0;
+  margin-bottom: 15px;
+  color: #333;
+  border-bottom: 2px solid #667eea;
+  padding-bottom: 10px;
+  font-size: 1.1em;
+}
+
+.config-item {
+  display: flex;
+  align-items: center;
+  padding: 10px 0;
+  border-bottom: 1px solid #e9ecef;
+}
+
+.config-item:last-child {
+  border-bottom: none;
+}
+
+.config-item .item-label {
+  flex: 1;
+  color: #555;
+  font-size: 0.95em;
+}
+
+.config-item .item-value {
+  flex: 0 0 150px;
+  text-align: right;
+}
+
+.config-item .item-value input {
+  text-align: right;
+}
+
+/* 上传区域 */
+.upload-area {
+  border: 2px dashed #667eea;
+  border-radius: 10px;
+  padding: 40px 20px;
+  text-align: center;
+  transition: all 0.3s;
+  cursor: pointer;
+  background: #f8f9fa;
+}
+
+.upload-area:hover {
+  background: #f0f2ff;
+  border-color: #5a6fd6;
+}
+
+.upload-area i {
+  font-size: 3em;
+  color: #667eea;
+  margin-bottom: 15px;
+}
+
+.upload-area p {
+  color: #666;
+  margin: 5px 0;
+}
+
+.upload-area span {
+  display: block;
+  color: #999;
+  font-size: 0.9em;
+  margin-top: 10px;
+}
+
+/* 按钮组 */
+.btn-group {
+  display: flex;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.btn {
+  padding: 12px 30px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1em;
+  font-weight: 500;
+  transition: all 0.3s;
+}
+
+.btn-primary {
+  background: #667eea;
+  color: white;
+}
+
+.btn-primary:hover {
+  background: #5a6fd6;
+}
+
+.btn-secondary {
+  background: #6c757d;
+  color: white;
+}
+
+.btn-secondary:hover {
+  background: #5a6268;
+}
+
+.btn-success {
+  background: #27ae60;
+  color: white;
+}
+
+.btn-success:hover {
+  background: #219a52;
+}
+
+/* 违章类型配置 */
+violation-type-config {
+  display: block;
+  margin-top: 15px;
+  padding: 15px;
+  background: #fff8e1;
+  border-radius: 8px;
+  border-left: 4px solid #ffc107;
+}
+
+violation-type-config summary {
+  font-weight: 500;
+  color: #666;
+  cursor: pointer;
+}
+
+violation-type-config .type-list {
+  margin-top: 10px;
+  padding-left: 20px;
+}
+
+.type-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+}
+
+.type-item .type-name {
+  color: #555;
+}
+
+.type-item .type-value {
+  color: #333;
+  font-weight: 500;
+}
+
+/* 比例控制配置 */
+.ratio-config {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+}
+
+.ratio-item {
+  background: white;
+  padding: 15px;
+  border-radius: 8px;
+  border: 1px solid #e9ecef;
+}
+
+.ratio-item h5 {
+  margin-top: 0;
+  color: #667eea;
+  font-size: 0.95em;
+}
+
+.ratio-item .ratio-label {
+  font-size: 0.85em;
+  color: #999;
+}
+
+.ratio-item .ratio-value {
+  font-size: 1.2em;
+  font-weight: bold;
+  color: #333;
+}
+
+/* 激活状态 */
+.active-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.active-toggle input {
+  width: auto;
+}
+
+.active-indicator {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.active-indicator.active {
+  background: #27ae60;
+  box-shadow: 0 0 5px rgba(39, 174, 96, 0.5);
+}
+
+.active-indicator.inactive {
+  background: #e74c3c;
+}
+
+/* 保存状态 */
+.save-status {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  padding: 12px 25px;
+  border-radius: 8px;
+  background: #333;
+  color: white;
+  font-size: 0.9em;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+  transform: translateY(100px);
+  transition: transform 0.3s;
+  z-index: 1000;
+}
+
+.save-status.show {
+  transform: translateY(0);
+}
+
+.save-status.success {
+  background: #27ae60;
+}
+
+.save-status.error {
+  background: #e74c3c;
+}
+
+/* 空状态 */
+.empty-state {
+  text-align: center;
+  padding: 60px 20px;
+  color: #666;
+}
+
+.empty-state i {
+  font-size: 4em;
+  margin-bottom: 20px;
+  color: #ddd;
+}
+
+/* 响应式 */
+@media (max-width: 768px) {
+  .admin-header h1 {
+    font-size: 1.5em;
+  }
+
+  .settings-tabs {
+    flex-direction: column;
+  }
+
+  .settings-tab {
+    width: 100%;
+    text-align: center;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .btn-group {
+    flex-direction: column;
+  }
+
+  .config-item {
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  .config-item .item-value {
+    width: 100%;
+    text-align: left;
+  }
+
+  .config-item .item-value input {
+    width: 100%;
+  }
+
+  .ratio-config {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .config-form {
+    padding: 20px;
+  }
+
+  .upload-area {
+    padding: 30px 15px;
+  }
+
+  .btn {
+    width: 100%;
+    text-align: center;
+  }
+}

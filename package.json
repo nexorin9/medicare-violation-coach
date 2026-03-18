@@ -1,0 +1,43 @@
+{
+  "name": "medicare-violation-coach",
+  "version": "1.0.0",
+  "description": "医保违章驾驶教练 - 将医保定额规则比作交通法规，帮助医院避免医保罚款",
+  "main": "src/server.js",
+  "bin": {
+    "load-data": "./bin/load-data.js",
+    "check-violations": "./bin/check-violations.js",
+    "score-driver": "./bin/score-driver.js",
+    "server": "./bin/server.js"
+  },
+  "scripts": {
+    "start": "node bin/server.js",
+    "dev": "node --watch bin/server.js",
+    "test": "node --test test/**/*.test.js",
+    "test:unit": "node --test test/unit/*.test.js",
+    "test:integration": "node --test test/integration/*.test.js"
+  },
+  "keywords": [
+    "medicare",
+    "healthcare",
+    "compliance",
+    "DRG",
+    "DIP",
+    "quota",
+    "road-traffic-analogy"
+  ],
+  "author": "ChaosForge Agent",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^12.1.0",
+    "cors": "^2.8.5",
+    "csv-parse": "^5.5.6",
+    "dotenv": "^16.4.5",
+    "exceljs": "^4.4.0",
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "mocha": "^11.7.5",
+    "supertest": "^6.3.4"
+  }
+}

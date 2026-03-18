@@ -1,0 +1,129 @@
+{
+  "hospitalInfo": {
+    "name": "示例医院",
+    "code": "HOSP001",
+    "level": "三级甲等",
+    "address": "示例市示例区示例路1号",
+    "phone": "0755-12345678",
+    "website": "http://www.examplehospital.com"
+  },
+  "departmentConfig": {
+    "departments": [
+      {
+        "code": "内科系统",
+        "name": "内科系统",
+        "level": "科室",
+        "director": "张主任",
+        "phone": "0755-1234561"
+      },
+      {
+        "code": "外科系统",
+        "name": "外科系统",
+        "level": "科室",
+        "director": "李主任",
+        "phone": "0755-1234562"
+      },
+      {
+        "code": "急诊科",
+        "name": "急诊医学科",
+        "level": "科室",
+        "director": "王主任",
+        "phone": "0755-1234563"
+      },
+      {
+        "code": "ICU",
+        "name": "重症医学科",
+        "level": "科室",
+        "director": "赵主任",
+        "phone": "0755-1234564"
+      },
+      {
+        "code": "检查科室",
+        "name": "影像检查科",
+        "level": "科室",
+        "director": "孙主任",
+        "phone": "0755-1234565"
+      },
+      {
+        "code": "药剂科",
+        "name": "药剂科",
+        "level": "科室",
+        "director": "周主任",
+        "phone": "0755-1234566"
+      }
+    ],
+    "doctors": [
+      {
+        "id": "DOC001",
+        "name": "内科医生1",
+        "department": "内科系统",
+        "title": "主任医师",
+        "years": 15,
+        "licenseLevel": "A"
+      },
+      {
+        "id": "DOC002",
+        "name": "内科医生2",
+        "department": "内科系统",
+        "title": "副主任医师",
+        "years": 10,
+        "licenseLevel": "B"
+      },
+      {
+        "id": "DOC003",
+        "name": "外科医生1",
+        "department": "外科系统",
+        "title": "主任医师",
+        "years": 12,
+        "licenseLevel": "A"
+      },
+      {
+        "id": "DOC004",
+        "name": "外科医生2",
+        "department": "外科系统",
+        "title": "主治医师",
+        "years": 6,
+        "licenseLevel": "B"
+      },
+      {
+        "id": "DOC005",
+        "name": "急诊医生1",
+        "department": "急诊科",
+        "title": "副主任医师",
+        "years": 8,
+        "licenseLevel": "B"
+      },
+      {
+        "id": "DOC006",
+        "name": "ICU医生1",
+        "department": "ICU",
+        "title": "主任医师",
+        "years": 20,
+        "licenseLevel": "A"
+      }
+    ]
+  },
+  "drgConfig": {
+    "drgGroups": [
+      {"code": "I21", "name": "急性心肌梗死", "simpleLimit": 15000, "complexLimit": 25000},
+      {"code": "I63", "name": "脑梗死", "simpleLimit": 20000, "complexLimit": 35000},
+      {"code": "J18", "name": "肺炎", "simpleLimit": 5000, "complexLimit": 10000},
+      {"code": "K35", "name": "急性阑尾炎", "simpleLimit": 8000, "complexLimit": 15000},
+      {"code": "S72", "name": "股骨颈骨折", "simpleLimit": 12000, "complexLimit": 20000},
+      {"code": "Z48", "name": "手术后护理", "simpleLimit": 3000, "complexLimit": 6000}
+    ]
+  },
+  "ratioControls": {
+    "drugRatio": {"max": 30, "warning": 25},
+    "materialRatio": {"max": 20, "warning": 15},
+    "checkRatio": {"max": 25, "warning": 20},
+    "surgeryRatio": {"max": 15, "warning": 12},
+    "selfPayRatio": {"max": 10, "warning": 8}
+  },
+  "settings": {
+    "currencyUnit": "元",
+    "dateFormat": "YYYY-MM-DD",
+    "timeZone": "Asia/Shanghai",
+    "threshold": 500000
+  }
+}
